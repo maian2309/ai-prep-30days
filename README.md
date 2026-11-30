@@ -4,7 +4,30 @@ Khóa tự học 30 ngày chuẩn bị cho chương trình AI Thực chiến: Py
 
 ## Cấu trúc
 
-Mỗi ngày một thư mục `ngayXX/` (luôn 2 chữ số):
+Mỗi ngày một thư mục `ngayXX/` (luôn 2 chữ số), bên trong chia 2 phần:
+
+```text
+ngayXX/
+├── ly_thuyet/   ← code gõ theo bài giảng (CS50P, Kaggle...)
+└── bai_tap/     ← bài được chấm + tra_loi.md + nhat_ky.md
+```
+
+## Môi trường chạy (làm một lần)
+
+Cả repo dùng chung một venv ở thư mục gốc:
+
+```bash
+cd /e/AI/ai-prep-30days
+python -m venv .venv
+source .venv/Scripts/activate
+pip install -r requirements.txt
+```
+
+Mỗi lần mở Git Bash: `source /e/AI/ai-prep-30days/.venv/Scripts/activate`, rồi `cd` vào đúng thư mục
+(ví dụ `ngay05/bai_tap`) và chạy `python ten_file.py` hoặc `pytest`.
+Cài thêm thư viện mới: `pip install <ten>` rồi `pip freeze > requirements.txt` ở thư mục gốc.
+
+## Lộ trình
 
 | Tuần | Ngày | Nội dung |
 | --- | --- | --- |

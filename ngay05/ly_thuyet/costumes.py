@@ -1,3 +1,5 @@
+# Opens and saves binary files
+
 import sys
 
 from PIL import Image

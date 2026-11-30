@@ -11,5 +11,5 @@
 
 ## Bài 4: Git branch (10đ)
 
-- Link Pull Request (đã merge): ___
+- Link Pull Request (đã merge): https://github.com/maian2309/ai-prep-30days/pull/1
 - Learn Git Branching: đã qua 4 màn Introduction Sequence + 4 màn Ramping Up (đính kèm ảnh chụp vào thư mục này, đặt tên `learn_git_branching.png`)

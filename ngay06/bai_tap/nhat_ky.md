@@ -12,4 +12,22 @@
 ## Bài 4: Git branch (10đ)
 
 - Link Pull Request (đã merge): https://github.com/maian2309/ai-prep-30days/pull/1
-- Learn Git Branching: đã qua 4 màn Introduction Sequence + 4 màn Ramping Up (đính kèm ảnh chụp vào thư mục này, đặt tên `learn_git_branching.png`)
+- Lịch sử branch (`git log --oneline --graph -8`):
+
+```text
+*   5e06ce0 (HEAD -> main, origin/main, origin/HEAD) Merge pull request #2 from maian2309/ngay06-nhat-ky
+|\  
+| * 7140fab (origin/ngay06-nhat-ky) Ngày 6: cập nhật nhật ký và ảnh Learn Git Branching
+|/  
+*   c65df57 Merge pull request #1 from maian2309/ngay06
+|\  
+| * 39f2405 (origin/ngay06) Ngày 6: OOP TaiKhoan, LopHoc và test pytest
+|/  
+* a99e20a Lý thuyết: thay bằng code bài giảng CS50P (bài 0–6 và 8), đặt thẳng trong ly_thuyet
+* 55f1dc2 Ngày 05: Sửa theo nhận xét bản final
+* c08060d Ngày 05: Nộp bài tập
+* 8bdc280 Sắp xếp lại: Mỗi ngày chia ly_thuyet và bai_tap, venv chung ổ gốc
+```
+
+- Các bước mình đã làm để đưa code từ branch `ngay06` vào `main`:
+  Mình tạo branch mới bằng `git switch -c ngay06`, viết code và test rồi commit trên branch đó. Sau đó mình đẩy branch lên GitHub bằng `git push -u origin ngay06`. Trên GitHub, mình mở Pull Request từ `ngay06` vào `main`, kiểm tra lại các thay đổi rồi bấm **Merge pull request**. Cuối cùng mình quay về `main` ở máy (`git switch main`) và chạy `git pull` để lấy bản đã merge về.

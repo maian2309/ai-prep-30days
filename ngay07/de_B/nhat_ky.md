@@ -9,4 +9,3 @@
   - `bao_cao.py`: in bảng theo nhân viên và dòng lỗi (13, 14, 15), ghi `bao_cao.json` giữ nguyên dấu tiếng Việt, báo lỗi rõ ràng khi thiếu tham số hoặc không tìm thấy file.
   - `test_cham_cong.py`: 10 test pytest phủ cả 4 phần, chạy xanh hết (10 passed).
   - `tra_loi_ly_thuyet.md`: trả lời 4 câu lý thuyết của Phần B.
-- Ghi chú cho lần sau: Phần lý thuyết cần viết lại bằng lời của mình trước khi nộp.

@@ -52,7 +52,7 @@ Xử lý dữ liệu bằng NumPy, Pandas và SQL; hiểu model ML học thế n
 
 | Ngày | Chủ đề | Học gì | Bài tập |
 | --- | --- | --- | --- |
-| 08 | NumPy, Jupyter | NumPy: the absolute basics; `shape`, `axis`, broadcasting | Điểm trọng số, chuẩn hóa z-score, so tốc độ vòng `for` và NumPy |
+| [08](ngay08/bai_tap/) | NumPy, Jupyter | NumPy: the absolute basics; `shape`, `axis`, broadcasting | Điểm trọng số, chuẩn hóa z-score, so tốc độ vòng `for` và NumPy |
 | 09 | Pandas 1 | Kaggle Pandas bài 1–3: đọc, chọn, tóm tắt dữ liệu | 10 câu phân tích dữ liệu Titanic |
 | 10 | Pandas 2, biểu đồ | Kaggle Pandas bài 4–6, Data Visualization: groupby, dữ liệu thiếu | Làm sạch Titanic, bảng tổng hợp, 3 biểu đồ, 3 nhận định |
 | 11 | SQL | SQLBolt bài 1–12, `sqlite3`: SELECT, GROUP BY, JOIN | Nạp Titanic vào SQLite, 8 truy vấn, đối chiếu với Pandas |

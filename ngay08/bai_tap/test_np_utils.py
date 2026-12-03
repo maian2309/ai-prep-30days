@@ -1,4 +1,4 @@
-"""Test tự kiểm tra (không bắt buộc, không tính điểm). Chạy: pytest"""
+"""Test tự kiểm tra. Chạy: pytest"""
 
 import numpy as np
 
@@ -15,4 +15,11 @@ def test_chuan_hoa_z_vi_du_de():
     assert np.allclose(ket_qua, [[-1.0, 0.0], [1.0, 0.0]])
 
 
-# Viết thêm test của bạn ở đây (ví dụ: trọng số tổng khác 1 phải raise ValueError)
+def test_diem_trong_so_tong_khac_1():
+    diem = np.array([[8, 6], [10, 7]])
+    try:
+        diem_trong_so(diem, np.array([0.5, 0.6]))
+    except ValueError as e:
+        assert str(e) == "Tổng trọng số khác 1"
+    else:
+        assert False, "Expected ValueError for weights not summing to 1"

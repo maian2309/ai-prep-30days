@@ -21,6 +21,11 @@ def diem_trong_so(diem: np.ndarray, trong_so: np.ndarray) -> np.ndarray:
         diem_trong_so(diem, np.array([0.5, 0.5]))  -> array([7. , 8.5])
     """
     # Viết code của bạn ở đây
+    if len(diem.shape) != 2 or len(trong_so.shape) != 1:
+        raise ValueError("Sai shape")
+    if abs(np.sum(trong_so) - 1) > 1e-9:
+        raise ValueError("Tổng trọng số khác 1")
+    return np.dot(diem, trong_so)
     pass
 
 
@@ -34,9 +39,15 @@ def chuan_hoa_z(x: np.ndarray, axis: int = 0) -> np.ndarray:
         chuan_hoa_z(np.array([[1, 5], [3, 5]]))  -> array([[-1., 0.], [ 1., 0.]])
     """
     # Viết code của bạn ở đây
+    mean = np.mean(x, axis=axis, keepdims=True)
+    std = np.std(x, axis=axis, keepdims=True)
+    std[std == 0] = 1  # Tránh chia cho 0
+    return (x - mean) / std
     pass
 
 
 if __name__ == "__main__":
     # Tự thử nhanh ở đây
+    print(diem_trong_so(np.array([[8, 6], [10, 7]]), np.array([0.5, 0.5])))
+    print(chuan_hoa_z(np.array([[1, 5], [3, 5]])))
     pass

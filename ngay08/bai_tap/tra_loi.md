@@ -41,7 +41,7 @@ Trả lời:
 - Vòng `for` đi qua trình thông dịch Python ở **từng phần tử**: đọc bytecode, kiểm tra kiểu, tạo đối tượng mới mỗi lần lặp.
 - Code vector hóa chỉ gọi **một lần** xuống mã C đã biên dịch; vòng lặp chạy trong C trên vùng nhớ liền nhau, kiểu dữ liệu biết trước, không tạo đối tượng, tận dụng được SIMD và cache CPU.
 
-Ví dụ thực tế: tổng bình phương 10 triệu số, vòng `for` ≈ 0,35 s, NumPy ≈ 0,065 s.
+Ví dụ thực tế: tổng bình phương 10 triệu số, vòng `for` ≈ 0,385 s, NumPy ≈ 0,041 s.
 
 ## Câu 5. Cố định seed (`default_rng(42)`) để làm gì? Vì sao quan trọng khi làm ML?
 

@@ -17,3 +17,6 @@ chroma_db/
 .DS_Store
 Thumbs.db
 */dataset/
+
+# Dữ liệu: không push thư mục dataset ở bất kỳ ngày nào
+dataset/

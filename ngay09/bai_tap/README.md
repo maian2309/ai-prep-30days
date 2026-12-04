@@ -9,13 +9,13 @@
 | --- | --- |
 | 0:00–0:15 | Khởi động: tự trả lời lại 5 câu hỏi Ngày 8, không xem bài cũ |
 | 0:15–1:15 | Kaggle Pandas bài 1–3 và exercise |
-| 1:15–1:25 | Tạo tài khoản Kaggle, tải `train.csv` và `test.csv` từ [Titanic](https://www.kaggle.com/competitions/titanic/data), đặt vào `data/` |
+| 1:15–1:25 | Mở `../dataset/train.csv` xem qua cấu trúc (dữ liệu Titanic đã tải sẵn, xem `../dataset/README.md`) |
 | 1:25–2:45 | Làm 10 câu phân tích trong `ngay09.ipynb` |
 | 2:45–3:00 | Nhật ký, commit, nộp bài |
 
 ## Bài tập (60 điểm, 6 điểm/câu)
 
-Làm trong `ngay09.ipynb`, đọc dữ liệu bằng `pd.read_csv("data/train.csv")`. Mỗi câu gồm **code + kết quả + một câu nhận xét** bằng lời của bạn. Mình sẽ so kết quả với đáp án trên cùng file `train.csv`.
+Làm trong `ngay09.ipynb`, đọc dữ liệu bằng `pd.read_csv("../dataset/train.csv")`. Mỗi câu gồm **code + kết quả + một câu nhận xét** bằng lời của bạn. Mình sẽ so kết quả với đáp án trên cùng file `train.csv`.
 
 1. Bộ dữ liệu có bao nhiêu dòng, bao nhiêu cột?
 2. Cột nào thiếu dữ liệu, thiếu bao nhiêu ô?

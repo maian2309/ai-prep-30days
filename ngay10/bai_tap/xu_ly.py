@@ -16,8 +16,20 @@ def lam_sach(df: pd.DataFrame) -> pd.DataFrame:
     - Thêm FamilySize = SibSp + Parch + 1
     - Thêm DiMotMinh: True khi FamilySize == 1
     """
-    # Viết code của bạn ở đây
-    pass
+    df = df.copy()
+    # Age thiếu  -> trung vị theo nhóm (Pclass, Sex)
+    df['Age'] = df['Age'].fillna(df.groupby(['Pclass', 'Sex'])['Age'].transform('median'))
+    # Embarked thiếu -> giá trị phổ biến nhất
+    df['Embarked'] = df['Embarked'].fillna(df['Embarked'].mode()[0])
+    # Bỏ cột Cabin, thêm CoCabin: 1 nếu có Cabin, 0 nếu không
+    df['CoCabin'] = df['Cabin'].notnull().astype(int)
+    df = df.drop('Cabin', axis=1)
+    # Thêm FamilySize = SibSp + Parch + 1
+    df['FamilySize'] = df['SibSp'] + df['Parch'] + 1
+    # Thêm DiMotMinh: True khi FamilySize == 1
+    df['DiMotMinh'] = df['FamilySize'] == 1
+
+    return df
 
 
 if __name__ == "__main__":

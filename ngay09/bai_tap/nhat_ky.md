@@ -1,6 +1,6 @@
 # Nhật ký Ngày 9
 
-- Khởi động (5 câu hỏi Ngày 8): Đã xong
+- Khởi động (5 câu hỏi Ngày 8): Đúng 5/5 câu
 - Thời gian học thực tế: 2 giờ 15 phút
 - Kaggle exercise bài 1–3: đã xong cả 3 bài (Creating, Reading and Writing; Indexing, Selecting & Assigning; Summary Functions and Maps) và đã commit trên Kaggle. Bản dịch tiếng Việt lưu trong `ly_thuyet/`.
 - 3 điều học được:
